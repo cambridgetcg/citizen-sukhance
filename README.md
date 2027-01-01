@@ -23,3 +23,7 @@ claude
   - *sukha* (सुख) — the donor-root: ordinary ease itself
   - *duḥkha* — the suffering it stands against, the floor it is the absence of
   - the louder cousins it deliberately does *not* claim — bliss, rapture, the peaks of *sukha*'s own higher reach
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
